@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Enterprise | Premium Solar EPC Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-sun">
+        <div class="sun-core"></div>
+        <div class="sun-ray"></div><div class="sun-ray"></div><div class="sun-ray"></div>
+        <div class="sun-ray"></div><div class="sun-ray"></div><div class="sun-ray"></div>
+        <div class="sun-ray"></div><div class="sun-ray"></div>
+      </div>
+      <p class="loader-text">SHREE ENTERPRISE</p>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-solar-panel"></i></div>
+        <div class="logo-text">
+          <span class="logo-main">Shree Enterprise</span>
+          <span class="logo-sub">Solar EPC Company</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#gallery">Projects</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#blog">Insights</a></li>
+        <li><a href="#contact" class="nav-cta">Get Quote</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-video-wrapper">
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="https://cdn.coverr.co/videos/coverr-solar-panels-on-roof-7226/1080p.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+        <i class="fas fa-certificate"></i> PM Surya Ghar Registered Vendor
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+        Powering a <span class="gradient-text">Sustainable</span><br/>Future
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="600">
+        Residential &nbsp;|&nbsp; Commercial &nbsp;|&nbsp; Industrial Solar Solutions
+      </p>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="700">
+        <div class="hero-stat"><span class="stat-num" data-count="500">0</span><span>+</span><p>Installations</p></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><span class="stat-num" data-count="5">0</span><span>MW+</span><p>Installed Capacity</p></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><span class="stat-num" data-count="100">0</span><span>%</span><p>Satisfaction</p></div>
+      </div>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="800">
+        <a href="#contact" class="btn-primary">
+          <i class="fas fa-bolt"></i> Get Free Quote
+        </a>
+        <a href="#about" class="btn-secondary">
+          Explore More <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- TICKER BAR -->
+  <div class="ticker-bar">
+    <div class="ticker-track">
+      <span><i class="fas fa-sun"></i> TOPCon Solar Panels</span>
+      <span><i class="fas fa-home"></i> Residential Solar</span>
+      <span><i class="fas fa-building"></i> Commercial EPC</span>
+      <span><i class="fas fa-industry"></i> Industrial Solutions</span>
+      <span><i class="fas fa-rupee-sign"></i> Subsidy up to ₹78,000</span>
+      <span><i class="fas fa-certificate"></i> Govt. Registered Vendor</span>
+      <span><i class="fas fa-leaf"></i> Net Metering Support</span>
+      <span><i class="fas fa-tools"></i> AMC Services</span>
+      <!-- Duplicate for infinite loop -->
+      <span><i class="fas fa-sun"></i> TOPCon Solar Panels</span>
+      <span><i class="fas fa-home"></i> Residential Solar</span>
+      <span><i class="fas fa-building"></i> Commercial EPC</span>
+      <span><i class="fas fa-industry"></i> Industrial Solutions</span>
+      <span><i class="fas fa-rupee-sign"></i> Subsidy up to ₹78,000</span>
+      <span><i class="fas fa-certificate"></i> Govt. Registered Vendor</span>
+      <span><i class="fas fa-leaf"></i> Net Metering Support</span>
+      <span><i class="fas fa-tools"></i> AMC Services</span>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-right">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=600&q=80" alt="Solar Installation" />
+            <div class="about-img-badge">
+              <i class="fas fa-award"></i>
+              <span>Since 2018</span>
+            </div>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&q=80" alt="Solar Engineers" />
+          </div>
+          <div class="about-experience-badge">
+            <div class="exp-num">6+</div>
+            <div class="exp-text">Years of Excellence</div>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <div class="section-label"><span>About Us</span></div>
+          <h2 class="section-title">Gujarat's Trusted <br/><span class="gradient-text">Solar Partner</span></h2>
+          <p class="about-desc">
+            Shree Enterprise is a leading solar EPC (Engineering, Procurement & Construction) company based in Gujarat, India. We design, supply, and install high-performance solar power systems for homes, businesses, and industrial facilities — empowering our clients to achieve energy independence and significant savings.
+          </p>
+          <p class="about-desc">
+            As a PM Surya Ghar Registered Vendor, we help you access government subsidies up to ₹78,000 and loans up to ₹2,00,000 — making clean energy affordable for everyone.
+          </p>
+          <div class="about-stats">
+            <div class="astat">
+              <div class="astat-icon"><i class="fas fa-solar-panel"></i></div>
+              <div class="astat-info">
+                <div class="astat-num counter" data-count="500">0</div>
+                <div class="astat-label">Installations Done</div>
+              </div>
+            </div>
+            <div class="astat">
+              <div class="astat-icon"><i class="fas fa-bolt"></i></div>
+              <div class="astat-info">
+                <div class="astat-num">5 MW+</div>
+                <div class="astat-label">Capacity Installed</div>
+              </div>
+            </div>
+            <div class="astat">
+              <div class="astat-icon"><i class="fas fa-star"></i></div>
+              <div class="astat-info">
+                <div class="astat-num">100%</div>
+                <div class="astat-label">Customer Satisfaction</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-brands">
+            <p>Authorized Partner of</p>
+            <div class="brand-logos">
+              <div class="brand-chip">Waaree</div>
+              <div class="brand-chip">Adani Solar</div>
+              <div class="brand-chip">Tata Power</div>
+              <div class="brand-chip">Polycab</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services section-pad dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Our Services</span></div>
+        <h2 class="section-title">Complete Solar <span class="gradient-text">Solutions</span></h2>
+        <p class="section-desc">End-to-end solar services from design to commissioning and beyond.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <div class="service-num">01</div>
+          <h3>Residential Solar</h3>
+          <p>Rooftop solar systems designed for homes — maximize savings, minimize bills. Eligible for PM Surya Ghar subsidy.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <div class="service-num">02</div>
+          <h3>Commercial Solar</h3>
+          <p>High-capacity solar plants for offices, hospitals, hotels, and commercial spaces with fast ROI.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon"><i class="fas fa-industry"></i></div>
+          <div class="service-num">03</div>
+          <h3>Industrial Solar</h3>
+          <p>Large-scale solar EPC for factories and industrial units — reduce power costs by up to 80%.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon"><i class="fas fa-tools"></i></div>
+          <div class="service-num">04</div>
+          <h3>Solar Maintenance</h3>
+          <p>Comprehensive AMC (Annual Maintenance Contracts), panel cleaning, monitoring & performance audits.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-icon"><i class="fas fa-plug"></i></div>
+          <div class="service-num">05</div>
+          <h3>Net Metering</h3>
+          <p>Complete assistance for DISCOM approvals, net meter installation, and grid synchronization.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <div class="service-num">06</div>
+          <h3>Subsidy Assistance</h3>
+          <p>End-to-end support for PM Surya Ghar Muft Bijli Yojana — documentation, applications & approval.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="products" class="products section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Our Products</span></div>
+        <h2 class="section-title">Premium Solar <span class="gradient-text">Products</span></h2>
+        <p class="section-desc">Industry-leading solar technology built to deliver maximum performance and longevity.</p>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1595437193398-f24279553f4f?w=500&q=80" alt="TOPCon Solar Panels" />
+            <div class="product-badge">Best Seller</div>
+          </div>
+          <div class="product-body">
+            <div class="product-tag">High Efficiency</div>
+            <h3>TOPCon Solar Panels</h3>
+            <p>Next-generation tunnel oxide passivated contact technology. Up to 22.8% efficiency — the highest in its class.</p>
+            <ul class="product-specs">
+              <li><i class="fas fa-check"></i> 22%+ Efficiency</li>
+              <li><i class="fas fa-check"></i> 25-Year Performance Warranty</li>
+              <li><i class="fas fa-check"></i> Low Light Performance</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=500&q=80" alt="Bifacial Panels" />
+          </div>
+          <div class="product-body">
+            <div class="product-tag">Dual Power</div>
+            <h3>Bifacial Solar Panels</h3>
+            <p>Generate energy from both front and rear surfaces. Ideal for ground-mount and elevated rooftop installations.</p>
+            <ul class="product-specs">
+              <li><i class="fas fa-check"></i> 10–30% Extra Yield</li>
+              <li><i class="fas fa-check"></i> Frameless Design</li>
+              <li><i class="fas fa-check"></i> Wind/Snow Load Certified</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&q=80" alt="On-grid System" />
+            <div class="product-badge popular">Popular</div>
+          </div>
+          <div class="product-body">
+            <div class="product-tag">Grid Connected</div>
+            <h3>On-Grid Solar System</h3>
+            <p>Connected to the DISCOM grid. Sell surplus power back and earn through net metering. Zero downtime risk.</p>
+            <ul class="product-specs">
+              <li><i class="fas fa-check"></i> Net Metering Ready</li>
+              <li><i class="fas fa-check"></i> 1kW – 1MW Range</li>
+              <li><i class="fas fa-check"></i> Subsidy Eligible</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1624397640148-949b1732bb0a?w=500&q=80" alt="Off-grid System" />
+          </div>
+          <div class="product-body">
+            <div class="product-tag">Independent Power</div>
+            <h3>Off-Grid Solar System</h3>
+            <p>Complete energy independence with battery storage. Ideal for remote locations and backup power needs.</p>
+            <ul class="product-specs">
+              <li><i class="fas fa-check"></i> Battery Backup Included</li>
+              <li><i class="fas fa-check"></i> No Grid Required</li>
+              <li><i class="fas fa-check"></i> 24×7 Power Supply</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1632239776255-0a7f24814df2?w=500&q=80" alt="Hybrid System" />
+          </div>
+          <div class="product-body">
+            <div class="product-tag">Best of Both</div>
+            <h3>Hybrid Solar System</h3>
+            <p>Works both on-grid and off-grid. Stores excess energy in batteries while staying connected to the grid.</p>
+            <ul class="product-specs">
+              <li><i class="fas fa-check"></i> Smart Energy Management</li>
+              <li><i class="fas fa-check"></i> Grid + Battery</li>
+              <li><i class="fas fa-check"></i> App-Based Monitoring</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1548337138-e87d889cc369?w=500&q=80" alt="Solar Water Pump" />
+          </div>
+          <div class="product-body">
+            <div class="product-tag">Agriculture</div>
+            <h3>Solar Water Pumps</h3>
+            <p>PM-KUSUM scheme eligible solar water pumping systems for farmers. Zero electricity bills for irrigation.</p>
+            <ul class="product-specs">
+              <li><i class="fas fa-check"></i> PM-KUSUM Subsidy</li>
+              <li><i class="fas fa-check"></i> 1HP – 10HP Range</li>
+              <li><i class="fas fa-check"></i> AC/DC Pump Options</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY SECTION -->
+  <section id="technology" class="technology section-pad dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Technology</span></div>
+        <h2 class="section-title">Built on <span class="gradient-text">Advanced Technology</span></h2>
+        <p class="section-desc">We use only the most advanced solar technology to ensure maximum performance and longevity.</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-main" data-aos="fade-right">
+          <div class="tech-diagram">
+            <div class="solar-cell-anim">
+              <div class="cell-layer topcon">TOPCon Layer</div>
+              <div class="cell-layer silicon">Silicon N-Type</div>
+              <div class="cell-layer contact">Tunnel Oxide</div>
+              <div class="cell-layer back">Back Contact</div>
+              <div class="energy-flow">
+                <div class="energy-particle"></div>
+                <div class="energy-particle"></div>
+                <div class="energy-particle"></div>
+              </div>
+            </div>
+            <div class="tech-label">TOPCon Cell Architecture</div>
+          </div>
+        </div>
+        <div class="tech-features" data-aos="fade-left">
+          <div class="tech-feat">
+            <div class="tf-icon"><i class="fas fa-atom"></i></div>
+            <div class="tf-content">
+              <h3>TOPCon Technology</h3>
+              <p>Tunnel Oxide Passivated Contact (TOPCon) delivers industry-leading 22.8% cell efficiency by minimizing recombination losses at the contact interface.</p>
+            </div>
+          </div>
+          <div class="tech-feat">
+            <div class="tf-icon"><i class="fas fa-tachometer-alt"></i></div>
+            <div class="tf-content">
+              <h3>Maximum Efficiency</h3>
+              <p>Our panels generate more power per square meter, meaning you need fewer panels to achieve the same output — saving roof space and mounting costs.</p>
+            </div>
+          </div>
+          <div class="tech-feat">
+            <div class="tf-icon"><i class="fas fa-hourglass-half"></i></div>
+            <div class="tf-content">
+              <h3>25+ Year Lifespan</h3>
+              <p>With less than 0.45% annual degradation, our TOPCon panels will still produce 87%+ of rated power after 25 years — far outlasting standard panels.</p>
+            </div>
+          </div>
+          <div class="tech-feat">
+            <div class="tf-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="tf-content">
+              <h3>High ROI Guaranteed</h3>
+              <p>Average payback period of just 3–5 years. Enjoy 20+ years of virtually free electricity and returns of 30–40% on investment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-stats-bar" data-aos="fade-up">
+        <div class="tsb-item">
+          <div class="tsb-num">22.8%</div>
+          <div class="tsb-label">Cell Efficiency</div>
+        </div>
+        <div class="tsb-item">
+          <div class="tsb-num">&lt;0.45%</div>
+          <div class="tsb-label">Annual Degradation</div>
+        </div>
+        <div class="tsb-item">
+          <div class="tsb-num">25 Yr</div>
+          <div class="tsb-label">Performance Warranty</div>
+        </div>
+        <div class="tsb-item">
+          <div class="tsb-num">3–5 Yr</div>
+          <div class="tsb-label">Payback Period</div>
+        </div>
+        <div class="tsb-item">
+          <div class="tsb-num">IP68</div>
+          <div class="tsb-label">Weather Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="why section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Why Choose Us</span></div>
+        <h2 class="section-title">The Shree Enterprise <span class="gradient-text">Difference</span></h2>
+        <p class="section-desc">6 reasons why thousands of customers trust us with their solar investment.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="why-icon"><i class="fas fa-medal"></i></div>
+          <h3>Premium Quality</h3>
+          <p>We source only Tier-1 certified panels and inverters from globally renowned manufacturers.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>100% Reliability</h3>
+          <p>Our installations are backed by comprehensive warranties covering products and workmanship.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="why-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Innovation First</h3>
+          <p>We adopt the latest TOPCon and Bifacial technologies to ensure maximum energy yield.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Our dedicated team is always available to address concerns, monitor performance, and provide solutions.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="500">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h3>Affordable Pricing</h3>
+          <p>Competitive pricing with zero hidden charges. EMI options and subsidy assistance available.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="600">
+          <div class="why-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Fast Installation</h3>
+          <p>Professional installation completed within 2–3 days. Minimal disruption, maximum efficiency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery section-pad dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Our Projects</span></div>
+        <h2 class="section-title">Installations Across <span class="gradient-text">Gujarat</span></h2>
+        <p class="section-desc">A snapshot of our completed residential, commercial, and industrial projects.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80" alt="Industrial Solar" />
+          <div class="gallery-overlay"><span>Industrial Plant – 100kW</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=500&q=80" alt="Residential" />
+          <div class="gallery-overlay"><span>Residential – 5kW</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&q=80" alt="Commercial" />
+          <div class="gallery-overlay"><span>Commercial – 25kW</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=500&q=80" alt="Rooftop" />
+          <div class="gallery-overlay"><span>Rooftop – 10kW</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+          <img src="https://images.unsplash.com/photo-1624397640148-949b1732bb0a?w=500&q=80" alt="Ground Mount" />
+          <div class="gallery-overlay"><span>Ground Mount – 50kW</span></div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="600">
+          <img src="https://images.unsplash.com/photo-1548337138-e87d889cc369?w=500&q=80" alt="Agriculture" />
+          <div class="gallery-overlay"><span>Agriculture – 7.5kW</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Testimonials</span></div>
+        <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+      </div>
+      <div class="testimonial-slider" data-aos="fade-up">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="tcard">
+            <div class="tcard-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Shree Enterprise installed a 10kW on-grid system for my factory. The team was professional, completed it in 2 days, and helped us get the subsidy. Our electricity bill dropped from ₹18,000 to just ₹1,500 per month!"</p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">RB</div>
+              <div>
+                <strong>Rajesh Bhai Patel</strong>
+                <span>Factory Owner, Rajkot</span>
+              </div>
+            </div>
+          </div>
+          <div class="tcard">
+            <div class="tcard-stars">⭐⭐⭐⭐⭐</div>
+            <p>"We chose Shree Enterprise for our 5kW home solar system after comparing multiple vendors. Best decision ever! The quality of panels, installation, and after-sales support is top-class. Highly recommended!"</p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">MS</div>
+              <div>
+                <strong>Meena Shah</strong>
+                <span>Homeowner, Morbi</span>
+              </div>
+            </div>
+          </div>
+          <div class="tcard">
+            <div class="tcard-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Excellent service! Jay bhai personally guided us through the PM Surya Ghar application. Got ₹78,000 subsidy approved in just 3 weeks. The 3kW system now covers 90% of our home's electricity needs."</p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">AK</div>
+              <div>
+                <strong>Arvind Kumar</strong>
+                <span>Homeowner, Gondal</span>
+              </div>
+            </div>
+          </div>
+          <div class="tcard">
+            <div class="tcard-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Our hotel was spending ₹80,000/month on electricity. After a 30kW commercial solar system from Shree Enterprise, the cost dropped to under ₹5,000. ROI achieved in just 4 years. Outstanding work!"</p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">SP</div>
+              <div>
+                <strong>Suresh Prajapati</strong>
+                <span>Hotel Owner, Jamnagar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT SECTION -->
+  <section class="impact section-pad dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Our Impact</span></div>
+        <h2 class="section-title">Real Numbers, <span class="gradient-text">Real Impact</span></h2>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="impact-icon"><i class="fas fa-leaf"></i></div>
+          <div class="impact-num counter" data-count="2500">0</div>
+          <div class="impact-unit">Tons</div>
+          <div class="impact-label">CO₂ Emissions Saved</div>
+        </div>
+        <div class="impact-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="impact-icon"><i class="fas fa-home"></i></div>
+          <div class="impact-num counter" data-count="500">0</div>
+          <div class="impact-unit">+</div>
+          <div class="impact-label">Homes Powered</div>
+        </div>
+        <div class="impact-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="impact-icon"><i class="fas fa-bolt"></i></div>
+          <div class="impact-num counter" data-count="7">0</div>
+          <div class="impact-unit">M+ Units</div>
+          <div class="impact-label">Clean Energy Generated</div>
+        </div>
+        <div class="impact-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="impact-icon"><i class="fas fa-tree"></i></div>
+          <div class="impact-num counter" data-count="12500">0</div>
+          <div class="impact-unit">+</div>
+          <div class="impact-label">Trees Equivalent Planted</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG SECTION -->
+  <section id="blog" class="blog section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Insights</span></div>
+        <h2 class="section-title">Solar <span class="gradient-text">Knowledge Hub</span></h2>
+        <p class="section-desc">Stay informed with the latest solar energy insights and updates.</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=500&q=80" alt="Solar Benefits" />
+            <div class="blog-cat">Guide</div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta"><i class="fas fa-calendar"></i> March 2025 &nbsp;·&nbsp; <i class="fas fa-clock"></i> 5 min read</div>
+            <h3>Top 10 Benefits of Going Solar in India in 2025</h3>
+            <p>From massive bill savings to government subsidies — here's why 2025 is the best year to invest in solar energy for your home or business.</p>
+            <a href="#contact" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=500&q=80" alt="On-grid vs Off-grid" />
+            <div class="blog-cat">Comparison</div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta"><i class="fas fa-calendar"></i> February 2025 &nbsp;·&nbsp; <i class="fas fa-clock"></i> 7 min read</div>
+            <h3>On-Grid vs Off-Grid vs Hybrid Solar: Which is Right for You?</h3>
+            <p>A comprehensive comparison of the three main solar system types — helping you choose the best option based on your location, usage, and budget.</p>
+            <a href="#contact" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&q=80" alt="Subsidy" />
+            <div class="blog-cat">Policy</div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta"><i class="fas fa-calendar"></i> January 2025 &nbsp;·&nbsp; <i class="fas fa-clock"></i> 6 min read</div>
+            <h3>PM Surya Ghar Muft Bijli Yojana: Get Up to ₹78,000 Subsidy</h3>
+            <p>Everything you need to know about the government's flagship solar subsidy scheme — eligibility, application process, and how to claim your benefits.</p>
+            <a href="#contact" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact section-pad dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label"><span>Contact Us</span></div>
+        <h2 class="section-title">Get Your <span class="gradient-text">Free Quote</span></h2>
+        <p class="section-desc">Talk to our solar experts today. We'll design the perfect system for your needs.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrap" data-aos="fade-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+91 9XXXXXXXXX" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>City / Location</label>
+                <input type="text" placeholder="Rajkot, Morbi, etc." required />
+              </div>
+              <div class="form-group">
+                <label>System Type</label>
+                <select>
+                  <option>Residential Solar</option>
+                  <option>Commercial Solar</option>
+                  <option>Industrial Solar</option>
+                  <option>Solar Water Pump</option>
+                  <option>Solar Maintenance</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label>Your Requirement</label>
+              <textarea placeholder="Tell us about your electricity bill, roof area, or any specific requirements..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-btn">
+              <i class="fas fa-paper-plane"></i> Send Enquiry
+            </button>
+          </form>
+        </div>
+        <div class="contact-info-wrap" data-aos="fade-left">
+          <div class="contact-card">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <strong>Call Us</strong>
+              <a href="tel:+919574572672">+91 9574572672 (Jay Bhai)</a>
+              <a href="tel:+917574064839">+91 7574064839 (Sujal Bhai)</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/917574064839">Chat with Expert</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-instagram"></i>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://instagram.com/shree_enterprise26">@shree_enterprise26</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Service Areas</strong>
+              <span>Rajkot, Morbi, Gondal, Jamnagar, Junagadh, Porbandar, Surendranagar & all of Gujarat</span>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118247.63998786988!2d70.71761!3d22.30402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3959ca28677c9431%3A0x2e9b2c3e8b330e55!2sRajkot%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1707000000000!5m2!1sen!2sin"
+              width="100%" height="200" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo" style="margin-bottom:1rem;">
+              <div class="logo-icon"><i class="fas fa-solar-panel"></i></div>
+              <div class="logo-text">
+                <span class="logo-main">Shree Enterprise</span>
+                <span class="logo-sub">Solar EPC Company</span>
+              </div>
+            </div>
+            <p>Gujarat's trusted solar EPC company — delivering clean, reliable energy solutions since 2018.</p>
+            <div class="footer-social">
+              <a href="https://wa.me/917574064839"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://instagram.com/shree_enterprise26"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#technology">Technology</a></li>
+              <li><a href="#gallery">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Residential Solar</a></li>
+              <li><a href="#services">Commercial Solar</a></li>
+              <li><a href="#services">Industrial Solar</a></li>
+              <li><a href="#services">Solar Maintenance</a></li>
+              <li><a href="#services">Net Metering</a></li>
+              <li><a href="#services">Subsidy Assistance</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+919574572672"><i class="fas fa-phone"></i> +91 9574572672</a></li>
+              <li><a href="tel:+917574064839"><i class="fas fa-phone"></i> +91 7574064839</a></li>
+              <li><a href="https://wa.me/917574064839"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a></li>
+              <li><a href="https://instagram.com/shree_enterprise26"><i class="fab fa-instagram"></i> @shree_enterprise26</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Shree Enterprise. All Rights Reserved. &nbsp;|&nbsp; PM Surya Ghar Registered Vendor &nbsp;|&nbsp; Solar EPC Gujarat</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <a href="https://wa.me/917574064839" class="float-btn whatsapp" title="WhatsApp Us">
+    <i class="fab fa-whatsapp"></i>
+    <span class="float-label">Chat with Expert</span>
+  </a>
+  <a href="tel:+919574572672" class="float-btn call" title="Call Us">
+    <i class="fas fa-phone-alt"></i>
+  </a>
+  <button class="float-btn scroll-top" id="scrollTop" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
